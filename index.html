@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mijaz & Wealth AI | PathFinder</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Mijaz & Wealth AI</h1>
+            <p>Based on the Science of Human Nature by Zeeshan Usmani</p>
+        </header>
+
+        <div class="progress-container">
+            <div id="progress" class="progress-bar"></div>
+        </div>
+
+        <div id="quiz-container">
+            <div class="question-card">
+                <p id="question-text">Loading question...</p>
+                <div class="options">
+                    <button class="btn-opt yes" onclick="handleAnswer(true)">YES</button>
+                    <button class="btn-opt no" onclick="handleAnswer(false)">NO</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="result-card" class="hidden">
+            <div id="certificate-content" class="cert-border">
+                <div class="cert-inner">
+                    <h1 id="mijaz-symbol" style="font-size: 80px; margin: 10px 0;"></h1>
+                    <h2 id="user-type-title"></h2>
+                    <div id="type-description"></div>
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <button class="btn-download" onclick="downloadPDF()">📥 Download Wealth Report</button>
+                <button class="btn-whatsapp" onclick="shareOnWhatsApp()">📱 Share on WhatsApp</button>
+            </div>
+
+            <div id="compare-section" class="compare-box">
+                <h3>Compare with a Friend</h3>
+                <p>Select your partner/friend's Mijaz:</p>
+                <select id="friend-mijaz" class="custom-select">
+                    <option value="Fire">🔥 Fire (Safravi)</option>
+                    <option value="Air">🌬️ Air (Damvi)</option>
+                    <option value="Water">💧 Water (Balgami)</option>
+                    <option value="Earth">🌍 Earth (Khaki)</option>
+                </select>
+                <button class="btn-check" onclick="checkChemistry()">Check Compatibility</button>
+                <div id="chemistry-result" class="hidden result-box"></div>
+            </div>
+            
+            <button class="btn-restart" onclick="location.reload()">Take Quiz Again</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
